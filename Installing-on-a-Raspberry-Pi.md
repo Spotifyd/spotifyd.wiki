@@ -1,4 +1,3 @@
-# Installing on a Raspberry Pi
 This guide will help you to install `spotifyd` on a Raspberry Pi and have it always running.
 
 ## Download
