@@ -11,6 +11,13 @@ Create a systemd service file and copy the config from https://github.com/Spotif
 sudo nano /etc/systemd/user/spotifyd.service
 ```
 
+if you want to run as user instead of root or have some `Failed to get D-Bus connection: Connection refused`, you define `spotifyd.service` in your home directory:
+```
+mkdir ~/.config/systemd/user/
+nano ~/.config/systemd/user/spotifyd.service
+systemctl --user daemon-reload
+```
+
 ## Config file
 Create your config:
 ```
