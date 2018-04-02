@@ -13,7 +13,7 @@ sudo nano /etc/systemd/user/spotifyd.service
 
 if you want to run as user instead of root or have some `Failed to get D-Bus connection: Connection refused`, you define `spotifyd.service` in your home directory:
 ```
-mkdir ~/.config/systemd/user/
+mkdir -p ~/.config/systemd/user/
 nano ~/.config/systemd/user/spotifyd.service
 systemctl --user daemon-reload
 ```
