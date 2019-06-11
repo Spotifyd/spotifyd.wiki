@@ -1,6 +1,6 @@
 ## Install the requirements
 ```
-sudo apt install rustc cargo libasound2-dev libssl-dev
+sudo apt install rustc cargo libasound2-dev libssl-dev pkg-config
 ```
 
 ## Clone the repository
