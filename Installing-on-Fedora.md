@@ -8,8 +8,6 @@
 
 ## Building spotifyd
 
-This takes a while...
-
 `cd spotifyd`
 `cargo build --release`
 
