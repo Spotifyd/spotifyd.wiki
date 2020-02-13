@@ -51,7 +51,9 @@ Now see if you can find it in the normal Spotify client (Devices in right bottom
 
 ## Starting spotifyd at boot
 ```
+sudo loginctl enable-linger <username>
 systemctl --user enable spotifyd.service
 ```
 
+The first command is required to enable your user to run long-running services. Without it systemd would kill the spotifyd process as soon as you log out, and only run it when you log in.
 Now `spotifyd` is always running on the Pi, so you can use it as a listening device remotely!
