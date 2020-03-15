@@ -1,0 +1,1 @@
+https://ghe.spotify.net/spotify-sdk/spotify-unicode
