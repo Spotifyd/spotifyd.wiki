@@ -1,4 +1,4 @@
-## Dunst notifications
+## Dunst Notifications (Using Spotify API)
 This script will show a dunst notification when you play/change/stop Spotify (and when the music change). It is using spotify APIs to get music details.
 
 ### Dependencies
@@ -43,3 +43,14 @@ fi
 ```
 * Make this script executable (```chmod +x ntification_script.sh```)
 * Add the line ```onevent = "bash /home/YOU_USER/bin/spotifyNotifications.sh"``` to your ```spotifyd.conf```
+
+## Dunst Notifications (Using Playerctl metadata)
+This script is a modification of the script supplied above, however instead of calling the Spotify API for track information, the metadata of the current track is used instead, leading to a more performant script.
+
+### Dependencies
+* [Playerctl](https://github.com/altdesktop/playerctl)
+
+### How to Use:
+* Download this [gist](https://gist.github.com/OscarVianValles/efe71e82337ed54b9aa704d3df28d2ae)
+* Make the script executable (```chmod +x notifications.sh```)
+* Add the line ```onevent = "/path/to/file/spotifyNotifications.sh"``` to your ```spotifyd.conf```
