@@ -25,7 +25,7 @@ mkdir ~/.config/spotifyd/
 nano ~/.config/spotifyd/spotifyd.conf
 ```
 
-Input the following data. Change the **username**, **password** and the **device_name**.
+Input the following data. Change the **username**, **password**, **device_name**, and the bitrate.
 ```
 [global]
 username = USER
