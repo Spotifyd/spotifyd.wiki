@@ -51,6 +51,6 @@ This script is a modification of the script supplied above, however instead of c
 * [Playerctl](https://github.com/altdesktop/playerctl)
 
 ### How to Use:
-* Download this [gist](https://gist.github.com/OscarVianValles/efe71e82337ed54b9aa704d3df28d2ae)
+* Download this [gist](https://gist.github.com/ohhskar/efe71e82337ed54b9aa704d3df28d2ae)
 * Make the script executable (```chmod +x notifications.sh```)
 * Add the line ```onevent = "/path/to/file/spotifyNotifications.sh"``` to your ```spotifyd.conf```
