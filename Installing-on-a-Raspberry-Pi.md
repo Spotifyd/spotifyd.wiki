@@ -3,7 +3,7 @@ This guide will help you to install `spotifyd` on a Raspberry Pi and have it alw
 ## Download
 1. Download the latest ARMv6 from https://github.com/Spotifyd/spotifyd/releases (use `wget`)
 2. Unzip the file: `unzip spotifyd-*.zip`
-You will now see a file called `spotifyd`. You can run it with `./spotifyd`
+You will now see a file called `spotifyd`. You can run it with `./spotifyd --no-daemon`
 
 ## Systemd daemon file
 Create a systemd service file and copy the config from https://github.com/Spotifyd/spotifyd/blob/master/contrib/spotifyd.service into it. Change **ExecStart** to where you unzipped the `spotifyd` binary.
