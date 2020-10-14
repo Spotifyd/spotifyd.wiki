@@ -7,5 +7,3 @@ Welcome to the spotifyd wiki!
 - [[Installing with Homebrew on macOS]]
 - spotifyd is available on the AUR for Arch Linux users [spotifyd-aur](https://aur.archlinux.org/packages/?O=0&K=spotifyd)
 
-## Miscellaneous
-- [[Workaround for media control keys support on macOS]]
