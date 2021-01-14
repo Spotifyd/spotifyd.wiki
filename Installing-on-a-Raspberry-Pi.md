@@ -28,16 +28,16 @@ nano ~/.config/spotifyd/spotifyd.conf
 Input the following data. Change the **username**, **password**, **device_name**, and the **bitrate**.
 ```
 [global]
-username = USER
-password = PASS
-backend = alsa
+username = "USER"
+password = "PASS"
+backend = "alsa"
 device = alsa_audio_device # Given by `aplay -L`
-mixer = PCM
-volume-controller = alsa # or alsa_linear, or softvol
+mixer = "PCM"
+volume-controller = "alsa" # or alsa_linear, or softvol
 #onevent = command_run_on_playback_event
-device_name = name_in_spotify_connect
+device_name = "name_in_spotify_connect"
 bitrate = 96|160|320
-cache_path = cache_directory
+cache_path = "cache_directory"
 volume-normalisation = true
 normalisation-pregain = -10
 ```
