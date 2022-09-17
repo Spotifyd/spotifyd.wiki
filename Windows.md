@@ -1,1 +1,0 @@
-[Donwload for windows](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
