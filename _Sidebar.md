@@ -1,1 +1,1 @@
-https://ghe.spotify.net/spotify-sdk/spotify-unicode
+The wiki has been replaced by the officially maintained docs, which can be found [here](https://spotifyd.github.io/spotifyd/).
