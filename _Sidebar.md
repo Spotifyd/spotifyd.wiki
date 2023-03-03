@@ -1,1 +1,1 @@
-The wiki has been replaced by the officially maintained docs, which can be found [here](https://spotifyd.github.io/spotifyd/).
+The wiki has been replaced by the officially maintained docs, which can be found [here](https://docs.spotifyd.rs/).
